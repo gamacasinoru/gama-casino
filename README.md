@@ -13,7 +13,7 @@
 <p>
   <a href="https://clck.ru/3QwAfa"
      style="display:inline-block; padding:10px 16px; background:#1677ff; color:#fff; text-decoration:none; font-weight:700; border-radius:0; letter-spacing:1px;">
-    Официальный Сайт gama casino
+    Официальный Сайт гама казино
   </a>
 </p>
 
